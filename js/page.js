@@ -11,6 +11,8 @@ function main() {
 
   document.title = "あけおめ";
 
+  document.getElementById("deleteAtNYD").textContent = "";
+
   const image = document.createElement("img");
   image.src = "./images/top.png";
   image.alt = "";
